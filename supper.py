@@ -1,4 +1,4 @@
-# supper in class
+# supper in class -  this for use objects inside parent class inside children class without re code same thing
 class Animals:
     def __init__(self, color, name):
         self.color = color
@@ -9,17 +9,18 @@ class Animals:
 
 class Cat(Animals):
     def __init__(self, color, name, age):
-        super().__init__(color, name)
+        super().__init__(color, name) # avoid code self.name and self.color again inside Cat class
+        super().describe() # also can access describe function using supper without re write describe function again
         self.age = age
 
 class Dog(Animals):
     def __init__(self, color, name, is_friendly):
-        super().__init__(color,name)
+        super().__init__(color,name) # avoid code self.name and self.color again inside Dog class
         self.is_friendly= is_friendly
 
 class Lion(Animals):
     def __init__(self, color, name, location):
-        super().__init__(color, name)
+        super().__init__(color, name) # avoid code self.name and self.color again inside Lion class
         self.location = location
 
 # executions
