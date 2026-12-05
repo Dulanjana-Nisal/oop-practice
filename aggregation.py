@@ -1,4 +1,4 @@
-# Aggregation in OOPs - always have independent class and parent should reference each child class
+# Aggregation in OOPs - always have independent class and parent should reference each child class there is "Has-a" relationship
 class Library:
     def __init__(self, name):
         self.name = name
